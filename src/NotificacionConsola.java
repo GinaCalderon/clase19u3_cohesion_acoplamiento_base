@@ -2,6 +2,6 @@
 public class NotificacionConsola implements ServicioNotificacion {
     @Override
     public String enviar(String mensaje) {
-        return "PENDIENTE_CONSOLA";
+        return "[Consola] " + mensaje;
     }
 }

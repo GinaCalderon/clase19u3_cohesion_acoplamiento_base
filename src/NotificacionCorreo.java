@@ -2,6 +2,6 @@
 public class NotificacionCorreo implements ServicioNotificacion {
     @Override
     public String enviar(String mensaje) {
-        return "PENDIENTE_CORREO";
+        return "[Correo] " + mensaje;
     }
 }
